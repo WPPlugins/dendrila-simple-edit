@@ -1,0 +1,1047 @@
+# Translations template for Dendrila Simple Edit.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the Dendrila Simple Edit
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Dendrila Simple Edit 0.0.2\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-22 15:33+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid " de la sélection"
+msgstr ""
+
+msgid " image sélectionnée"
+msgstr ""
+
+msgid " images sélectionnées"
+msgstr ""
+
+msgid " sur 5 — "
+msgstr ""
+
+msgid ". Pensez à enregistrer."
+msgstr ""
+
+msgid "1. Choisissez la mise en page"
+msgstr ""
+
+msgid "2. Personnalisez les couleurs du modèle"
+msgstr ""
+
+msgid "Accueil"
+msgstr ""
+
+msgid "Actions du formulaire (également disponibles en bas)"
+msgstr ""
+
+msgid "Activer uniquement les outils nécessaires"
+msgstr ""
+
+msgid "Adresse de l’image"
+msgstr ""
+
+msgid "Adresse du lien"
+msgstr ""
+
+msgid "Aide"
+msgstr ""
+
+msgid "Ajouter cet article à la newsletter"
+msgstr ""
+
+msgid "Ajouter des images"
+msgstr ""
+
+msgid "Ajouter un élément"
+msgstr ""
+
+msgid "Alignement de cet élément"
+msgstr ""
+
+msgid "Aperçu de cet élément"
+msgstr ""
+
+msgid "Aperçu du cadre de l’image"
+msgstr ""
+
+msgid "Aperçu du contenu"
+msgstr ""
+
+msgid "Après validation, l’espace d’édition est accessible aux rôles autorisés."
+msgstr ""
+
+msgid "Ardoise"
+msgstr ""
+
+msgid ""
+"Article ajouté. Vous pouvez maintenant modifier chaque élément dans la newsletter, sans"
+" changer l’article original."
+msgstr ""
+
+msgid "Article inséré dans la newsletter."
+msgstr ""
+
+msgid "Article à présenter"
+msgstr ""
+
+msgid "Articles"
+msgstr ""
+
+msgid "Attribuer cette liste à un éditeur"
+msgstr ""
+
+msgid "Aucun article publié avec un paragraphe n’est disponible pour le moment."
+msgstr ""
+
+msgid "Aucun brouillon enregistré pour le moment."
+msgstr ""
+
+msgid "Automatique"
+msgstr ""
+
+msgid "Autorisations"
+msgstr ""
+
+msgid "Bleu"
+msgstr ""
+
+msgid "Boutique"
+msgstr ""
+
+msgid "Bouton"
+msgstr ""
+
+msgid "Boutons"
+msgstr ""
+
+msgid "Brique"
+msgstr ""
+
+msgid "Brouillon"
+msgstr ""
+
+msgid "Brouillon enregistré."
+msgstr ""
+
+msgid "Brouillons de newsletters"
+msgstr ""
+
+msgid "Campagnes préparées et envoyées"
+msgstr ""
+
+msgid "Catalogue — fiches en grille de deux colonnes"
+msgstr ""
+
+msgid "Centré"
+msgstr ""
+
+msgid "Changer la mise en page et les couleurs de ce brouillon"
+msgstr ""
+
+msgid "Changez l’ordre des liens, sans toucher à leur destination."
+msgstr ""
+
+msgid "Choisir ce que chacun peut modifier"
+msgstr ""
+
+msgid "Choisir dans la médiathèque"
+msgstr ""
+
+msgid "Choisir les images autorisées"
+msgstr ""
+
+msgid "Choisir les pages et articles modifiables"
+msgstr ""
+
+msgid "Choisir ou importer une image"
+msgstr ""
+
+msgid "Choisir un article publié"
+msgstr ""
+
+msgid "Choisir une couleur personnalisée"
+msgstr ""
+
+msgid "Choisir une image"
+msgstr ""
+
+msgid "Choisir une image autorisée"
+msgstr ""
+
+msgid "Choisissez la page à modifier et personnalisez son titre, ses textes et ses images."
+msgstr ""
+
+msgid ""
+"Choisissez les outils et les images accessibles aux comptes ayant le rôle « Édition "
+"simple »."
+msgstr ""
+
+msgid "Choisissez un article autorisé et modifiez son titre et son contenu."
+msgstr ""
+
+msgid "Choisissez un élément ci-dessus pour commencer."
+msgstr ""
+
+msgid "Classique — en-tête, contenu, bouton"
+msgstr ""
+
+msgid ""
+"Cochez uniquement les contenus que les utilisateurs « Édition simple » pourront "
+"modifier. Les pages construites avec Gutenberg, Divi, Elementor ou d’autres "
+"constructeurs restent protégées."
+msgstr ""
+
+msgid "Comprendre comment ça marche"
+msgstr ""
+
+msgid "Configuration de Dendrila Simple Edit"
+msgstr ""
+
+msgid "Configuration des envois"
+msgstr ""
+
+msgid "Configuration en cours"
+msgstr ""
+
+msgid "Configurer FluentSMTP"
+msgstr ""
+
+msgid "Connexion FluentSMTP nécessaire"
+msgstr ""
+
+msgid "Connexion détectée, vous pouvez activer le module."
+msgstr ""
+
+msgid "Connexion pour envoyer les e-mails"
+msgstr ""
+
+msgid "Consultez les changements précédents et les pages qui utilisent vos textes."
+msgstr ""
+
+msgid "Contenu"
+msgstr ""
+
+msgid "Contenu de la newsletter"
+msgstr ""
+
+msgid "Contenu soumis à validation."
+msgstr ""
+
+msgid "Contenu validé. Aucun e-mail envoyé."
+msgstr ""
+
+msgid "Contenus accessibles"
+msgstr ""
+
+msgid "Contenus en attente de validation"
+msgstr ""
+
+msgid "Continuer vers la rédaction"
+msgstr ""
+
+msgid "Copie impossible : sélectionnez le code"
+msgstr ""
+
+msgid "Copié !"
+msgstr ""
+
+msgid "Couleur automatique"
+msgstr ""
+
+msgid "Couleur du cadre"
+msgstr ""
+
+msgid "Couleur du texte ou du bouton"
+msgstr ""
+
+msgid "Couleur d’accent"
+msgstr ""
+
+msgid "Courriels et inscription lors d’une commande"
+msgstr ""
+
+msgid "Création de contenus et menu principal"
+msgstr ""
+
+msgid "Créer de nouveaux articles (brouillons)"
+msgstr ""
+
+msgid "Créer de nouvelles pages (brouillons)"
+msgstr ""
+
+msgid "Créer des catégories et sous-catégories de produits"
+msgstr ""
+
+msgid "Créer des produits variables, groupés ou externes"
+msgstr ""
+
+msgid "Créer et gérer ses listes et leurs contacts"
+msgstr ""
+
+msgid "Créer un brouillon"
+msgstr ""
+
+msgid "Créer un produit (brouillon)"
+msgstr ""
+
+msgid "Créer une nouvelle newsletter"
+msgstr ""
+
+msgid ""
+"Demandez explicitement l’inscription pendant le paiement, sans cocher la case par "
+"défaut. Les clients reçoivent une demande de confirmation. Une désinscription "
+"antérieure reste protégée."
+msgstr ""
+
+msgid "Dendrila Simple Edit doit être configuré avant utilisation."
+msgstr ""
+
+msgid "Dendrila Simple Edit est incomplet. Réinstallez le ZIP complet du plugin."
+msgstr ""
+
+msgid "Descendre : "
+msgstr ""
+
+msgid "Description de l’image"
+msgstr ""
+
+msgid "Donnez un nom à la liste. Vous pourrez ensuite y ajouter des contacts."
+msgstr ""
+
+msgid "Définir les autorisations des rôles"
+msgstr ""
+
+msgid "Déplacement annulé."
+msgstr ""
+
+msgid "Déplier"
+msgstr ""
+
+msgid "Déplier le bloc"
+msgstr ""
+
+msgid "Elle pourra confirmer son réabonnement par e-mail."
+msgstr ""
+
+msgid "En attente de validation"
+msgstr ""
+
+msgid "Enregistrement non confirmé."
+msgstr ""
+
+msgid "Enregistrer la synchronisation"
+msgstr ""
+
+msgid "Enregistrer le brouillon"
+msgstr ""
+
+msgid "Envoyez une invitation uniquement si cette personne vous l’a demandé."
+msgstr ""
+
+msgid ""
+"FluentSMTP assure l’envoi des messages depuis WordPress. Vérifiez sa connexion avant de"
+" lancer une newsletter."
+msgstr ""
+
+msgid ""
+"FluentSMTP doit être actif et posséder une connexion e-mail configurée avant de "
+"terminer la configuration du module Newsletters."
+msgstr ""
+
+msgid ""
+"FluentSMTP doit être installé et actif. Une connexion doit être configurée avant le "
+"premier envoi."
+msgstr ""
+
+msgid ""
+"FluentSMTP est absent ou inactif. L’activation du module Newsletters est bloquée "
+"jusqu’à son activation."
+msgstr ""
+
+msgid "FluentSMTP est obligatoire pour le mailing."
+msgstr ""
+
+msgid "FluentSMTP nécessaire"
+msgstr ""
+
+msgid "FluentSMTP requis"
+msgstr ""
+
+msgid "Fond du contenu"
+msgstr ""
+
+msgid "Fond extérieur"
+msgstr ""
+
+msgid "Grand titre"
+msgstr ""
+
+msgid "Gérer les variations des produits"
+msgstr ""
+
+msgid "Historique"
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Image "
+msgstr ""
+
+msgid "Image choisie"
+msgstr ""
+
+msgid "Image sélectionnée"
+msgstr ""
+
+msgid "Installer FluentSMTP"
+msgstr ""
+
+msgid "Installez/activez FluentSMTP et configurez une connexion avant d’activer ce module."
+msgstr ""
+
+msgid "Insérer un article du site"
+msgstr ""
+
+msgid "Intertitre"
+msgstr ""
+
+msgid "Je souhaite recevoir la newsletter du site (confirmation par e-mail)."
+msgstr ""
+
+msgid ""
+"Le module Newsletters exige FluentSMTP installé, activé et configuré avec une connexion"
+" d’envoi. L’inscription marketing pendant la commande est facultative et décochée par "
+"défaut."
+msgstr ""
+
+msgid ""
+"Le module Newsletters nécessite FluentSMTP installé et activé. Activez FluentSMTP dans "
+"Extensions, puis reprenez cette étape."
+msgstr ""
+
+msgid "Le titre qui ouvre le message"
+msgstr ""
+
+msgid ""
+"Les administrateurs conservent leurs droits natifs. Tout autre rôle est refusé par "
+"défaut."
+msgstr ""
+
+msgid "Les couleurs des éléments individuels peuvent ensuite être personnalisées séparément."
+msgstr ""
+
+msgid ""
+"Les désinscriptions historiques doivent être migrées avant le premier envoi. Le module "
+"refuse les campagnes si cette protection échoue."
+msgstr ""
+
+msgid ""
+"Les fonctions désactivées resteront inaccessibles. Elles pourront être activées plus "
+"tard."
+msgstr ""
+
+msgid ""
+"Les images importées sont disponibles. Rechargez la page pour voir les nouvelles "
+"miniatures."
+msgstr ""
+
+msgid ""
+"Les mises en page complexes restent protégées. Ne cochez que les contenus dont "
+"l’édition est volontairement déléguée."
+msgstr ""
+
+msgid "Les modifications ultérieures se font depuis les réglages du plugin."
+msgstr ""
+
+msgid "Lien"
+msgstr ""
+
+msgid "Listes et contacts"
+msgstr ""
+
+msgid ""
+"Lors de chaque envoi, Simple Edit ajoute automatiquement un lien de désinscription "
+"individuel en bas du message. Vous n’avez rien à insérer et ce lien ne peut pas être "
+"retiré depuis l’éditeur."
+msgstr ""
+
+msgid "L’insertion n’a pas pu être terminée. Vérifiez le contenu."
+msgstr ""
+
+msgid "Magazine — une grande ouverture et des rubriques"
+msgstr ""
+
+msgid "Mailing et WooCommerce"
+msgstr ""
+
+msgid "Menu principal"
+msgstr ""
+
+msgid "Mes newsletters"
+msgstr ""
+
+msgid "Mettez à jour uniquement les informations de produits qui vous ont été confiées."
+msgstr ""
+
+msgid "Modifier des produits déjà publiés"
+msgstr ""
+
+msgid "Modifier le brouillon"
+msgstr ""
+
+msgid "Modifier le prix régulier"
+msgstr ""
+
+msgid "Modifier le stock"
+msgstr ""
+
+msgid "Modifier les articles existants autorisés"
+msgstr ""
+
+msgid "Modifier les brouillons"
+msgstr ""
+
+msgid "Modifier les catégories existantes"
+msgstr ""
+
+msgid "Modifier les pages existantes autorisées"
+msgstr ""
+
+msgid "Modifier les produits"
+msgstr ""
+
+msgid "Modifier les textes"
+msgstr ""
+
+msgid "Modifier mon site"
+msgstr ""
+
+msgid "Modifier un article"
+msgstr ""
+
+msgid "Modifier un événement"
+msgstr ""
+
+msgid "Modifier une page"
+msgstr ""
+
+msgid ""
+"Modifiez le titre, la description, les dates, les horaires et le lieu des événements "
+"autorisés."
+msgstr ""
+
+msgid "Modules"
+msgstr ""
+
+msgid "Modèle de newsletter"
+msgstr ""
+
+msgid "Monter : "
+msgstr ""
+
+msgid "Newsletters"
+msgstr ""
+
+msgid "Newsletters :"
+msgstr ""
+
+msgid "Nouvelle newsletter"
+msgstr ""
+
+msgid "Objet de la newsletter"
+msgstr ""
+
+msgid "Offrez un café au développeur"
+msgstr ""
+
+msgid "Ordre mis à jour."
+msgstr ""
+
+msgid "Ouvrir les réglages FluentSMTP"
+msgstr ""
+
+msgid "Ouvrir l’assistant"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Permissions par rôle"
+msgstr ""
+
+msgid "Personnalisée :"
+msgstr ""
+
+msgid "Photo ou illustration"
+msgstr ""
+
+msgid ""
+"Pour activer le module Newsletters, installez et activez FluentSMTP, puis configurez au"
+" moins une connexion d’envoi dans ses réglages."
+msgstr ""
+
+msgid "Pour séparer deux parties"
+msgstr ""
+
+msgid "Produits WooCommerce"
+msgstr ""
+
+msgid "Proposer un réabonnement"
+msgstr ""
+
+msgid "Proposer une inscription facultative lors de la commande"
+msgstr ""
+
+msgid "Prune"
+msgstr ""
+
+msgid "Préparer et envoyer ses newsletters sans validation préalable"
+msgstr ""
+
+msgid "Préparer un envoi"
+msgstr ""
+
+msgid "Préparer une campagne"
+msgstr ""
+
+msgid "Préparer une newsletter"
+msgstr ""
+
+msgid ""
+"Préparez vos messages et, si vous disposez du droit d’envoi, choisissez vos "
+"destinataires et lancez votre campagne."
+msgstr ""
+
+msgid "Prévisualiser le contenu"
+msgstr ""
+
+msgid "Prête à préparer pour un envoi"
+msgstr ""
+
+msgid "Publier les nouveaux articles sans validation"
+msgstr ""
+
+msgid "Publier les nouvelles pages sans validation"
+msgstr ""
+
+msgid "Publier les produits sans validation"
+msgstr ""
+
+msgid "Publier sur le site immédiatement"
+msgstr ""
+
+msgid "Quatre structures différentes. Votre dernier modèle choisi est présélectionné."
+msgstr ""
+
+msgid "Que voulez-vous faire ?"
+msgstr ""
+
+msgid "Quelques repères pour modifier le site sans risque."
+msgstr ""
+
+msgid "Rechercher FluentSMTP dans les extensions"
+msgstr ""
+
+msgid "Replier"
+msgstr ""
+
+msgid "Replier : "
+msgstr ""
+
+msgid "Retirer"
+msgstr ""
+
+msgid "Retirer "
+msgstr ""
+
+msgid "Retrouver une ancienne version"
+msgstr ""
+
+msgid ""
+"Récupérez son titre et son premier paragraphe. Après insertion, ces textes sont "
+"indépendants : vous pouvez les modifier sans changer l’article d’origine."
+msgstr ""
+
+msgid "Rédiger les newsletters"
+msgstr ""
+
+msgid "Réorganiser le menu principal"
+msgstr ""
+
+msgid "Souhaitez-vous recevoir à nouveau les newsletters de cette liste ?"
+msgstr ""
+
+msgid "Soumettre pour publication après validation"
+msgstr ""
+
+msgid "Soumettre à validation"
+msgstr ""
+
+msgid "Soutenir le développement"
+msgstr ""
+
+msgid "Suivre les envois"
+msgstr ""
+
+msgid "Synchronisation WooCommerce"
+msgstr ""
+
+msgid "Texte"
+msgstr ""
+
+msgid "Titre de section"
+msgstr ""
+
+msgid "Titre principal"
+msgstr ""
+
+msgid "Tout désélectionner"
+msgstr ""
+
+msgid "Tout sélectionner"
+msgstr ""
+
+msgid ""
+"Un administrateur doit terminer la configuration de Dendrila Simple Edit avant son "
+"utilisation."
+msgstr ""
+
+msgid ""
+"Un clic sur « Lancer » n’envoie rien immédiatement : les messages seront traités par "
+"petits lots planifiés."
+msgstr ""
+
+msgid "Un lien bien visible"
+msgstr ""
+
+msgid "Un lien dans le texte"
+msgstr ""
+
+msgid "Un ou plusieurs paragraphes"
+msgstr ""
+
+msgid ""
+"Uniquement les commandes payées et consenties. Les courriels transactionnels restent "
+"gérés par WooCommerce."
+msgstr ""
+
+msgid "Utiliser aussi ce modèle par défaut pour mes prochaines newsletters"
+msgstr ""
+
+msgid "Utiliser ces images"
+msgstr ""
+
+msgid "Utiliser cette image"
+msgstr ""
+
+msgid "Validations"
+msgstr ""
+
+msgid "Valider"
+msgstr ""
+
+msgid "Valider les produits proposés"
+msgstr ""
+
+msgid "Valider un contenu"
+msgstr ""
+
+msgid "Validée, non envoyée"
+msgstr ""
+
+msgid "Vert"
+msgstr ""
+
+msgid "Vous pouvez choisir 60 images maximum. Réduisez votre sélection."
+msgstr ""
+
+msgid "Vérification"
+msgstr ""
+
+msgid "Vérification finale"
+msgstr ""
+
+msgid "Vérifiez la liste : numéros valides, 60 images maximum."
+msgstr ""
+
+msgid "Vérifiez les propositions avant qu’elles ne soient mises en ligne."
+msgstr ""
+
+msgid "connexion détectée"
+msgstr ""
+
+msgid "connexion manquante"
+msgstr ""
+
+msgid "inactif ou non configuré — veuillez corriger avant validation"
+msgstr ""
+
+msgid "nouvel onglet"
+msgstr ""
+
+msgid "prêt"
+msgstr ""
+
+msgid "À droite"
+msgstr ""
+
+msgid "À gauche"
+msgstr ""
+
+msgid "À modifier"
+msgstr ""
+
+msgid "Éditorial — lettre aérée et typographie soignée"
+msgstr ""
+
+msgid "Élément"
+msgstr ""
+
+msgid "Élément descendu."
+msgstr ""
+
+msgid "Élément remonté."
+msgstr ""
+
+msgid "Élément retiré."
+msgstr ""
+
+msgid "Étape "
+msgstr ""
+
+msgid "État FluentSMTP :"
+msgstr ""
+
+msgid "Événements"
+msgstr ""
+
+msgid "Quitter l’assistant"
+msgstr ""
+
+msgid "Outils disponibles"
+msgstr ""
+
+msgid ""
+"Choisissez les fonctions accessibles sur le site. Configurez ensuite les droits dans « "
+"Rôles et permissions »."
+msgstr ""
+
+msgid "Activé"
+msgstr ""
+
+msgid "Désactivé"
+msgstr ""
+
+msgid "FluentSMTP est requis pour les newsletters."
+msgstr ""
+
+msgid "Connexion détectée."
+msgstr ""
+
+msgid "Connexion manquante : activation impossible."
+msgstr ""
+
+msgid "Activer"
+msgstr ""
+
+msgid "Enregistrer"
+msgstr ""
+
+msgid "Accès refusé."
+msgstr ""
+
+msgid "Configuration réservée à l’administration."
+msgstr ""
+
+msgid "Module inconnu."
+msgstr ""
+
+msgid "Pour activer les newsletters, configurez une connexion FluentSMTP."
+msgstr ""
+
+msgid "Rôles et permissions"
+msgstr ""
+
+msgid "Validation"
+msgstr ""
+
+msgid "Assistant de configuration"
+msgstr ""
+
+msgid ""
+"Reprendre manuellement les cinq étapes sans désinstaller le plugin. Les listes et "
+"contacts sont conservés, et vous pouvez quitter le parcours à tout moment. Une mise à "
+"jour ne relancera jamais l’assistant."
+msgstr ""
+
+msgid "Relancer l’assistant de configuration"
+msgstr ""
+
+msgid "Pages, articles et événements"
+msgstr ""
+
+msgid "Images"
+msgstr ""
+
+msgid "Champs complémentaires"
+msgstr ""
+
+msgid "Textes et coordonnées"
+msgstr ""
+
+msgid ""
+"Ouvrez uniquement le module et le rôle à configurer. Les administrateurs conservent "
+"tous leurs droits."
+msgstr ""
+
+msgid "Activation et désactivation : rubrique « Modules »."
+msgstr ""
+
+msgid "Le menu et ses sous-menus ont été enregistrés."
+msgstr ""
+
+msgid "Aucune modification à enregistrer."
+msgstr ""
+
+msgid "Le menu a changé depuis son ouverture. Rechargez la page."
+msgstr ""
+
+msgid "La réorganisation n’a pas été enregistrée. Réessayez."
+msgstr ""
+
+msgid "Organiser le menu principal"
+msgstr ""
+
+msgid ""
+"Cette navigation comporte plusieurs menus ou des blocs complexes. Vous pouvez les "
+"organiser depuis l’éditeur WordPress du site, sans risquer d’en perdre le contenu."
+msgstr ""
+
+msgid ""
+"Glissez la poignée pour réorganiser les liens. Déposez sur « Sous-menu » pour créer un "
+"groupe, ou utilisez les boutons et la liste « Parent ». Vous pouvez également choisir "
+"si chaque groupe est ouvert ou fermé sur mobile."
+msgstr ""
+
+msgid ""
+"Votre menu est actuellement automatique : tant que vous ne créez pas de groupe, les "
+"nouvelles pages s’y ajoutent. La création d’un sous-menu le transformera en menu "
+"explicite : les nouvelles pages devront alors être ajoutées depuis WordPress."
+msgstr ""
+
+msgid "Aucun lien à organiser."
+msgstr ""
+
+msgid "↳ Sous-menu ici"
+msgstr ""
+
+#, python-format
+msgid "Monter : %s"
+msgstr ""
+
+#, python-format
+msgid "Descendre : %s"
+msgstr ""
+
+#, python-format
+msgid "Déplacer : %s"
+msgstr ""
+
+msgid "Sous-menu de"
+msgstr ""
+
+msgid "— Niveau principal —"
+msgstr ""
+
+msgid "Sur mobile"
+msgstr ""
+
+msgid "Fermé par défaut"
+msgstr ""
+
+msgid "Ouvert par défaut"
+msgstr ""
+
+msgid ""
+"Je confirme la conversion en menu manuel si je crée un sous-menu (les nouvelles pages "
+"ne seront plus ajoutées automatiquement)."
+msgstr ""
+
+msgid "Enregistrer le menu et les sous-menus"
+msgstr ""
+
+msgid "Afficher ou masquer le sous-menu"
+msgstr ""
+
+msgid "Sous-menu créé. Pensez à enregistrer."
+msgstr ""
+
+msgid "Lien replacé au premier niveau. Pensez à enregistrer."
+msgstr ""
+
+msgid "Choisissez un parent du premier niveau, sans créer de troisième niveau."
+msgstr ""
+
+msgid "Déplacez ce lien. Déposez sur « Sous-menu » pour grouper."
+msgstr ""
+
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Accès aux plugins"
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Sélection de plugins invalide."
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Ce plugin ne possède plus de menu disponible. Rechargez la page."
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Choisissez les extensions que les comptes « Édition simple » pourront utiliser depuis leur administration, en plus de Simple Edit."
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "L’accès concerne les écrans et les actions du plugin choisi. Les extensions de gestion des utilisateurs, de sauvegarde ou de code peuvent donner des pouvoirs importants sur le site."
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Les accès aux plugins ont été enregistrés."
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Aucune autre extension active."
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Aucun menu d’administration détecté pour cette extension."
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Enregistrer les accès aux plugins"
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Décochez une extension pour retirer son accès. Les changements s’appliquent dès la prochaine action. Aucun rôle administrateur n’est attribué."
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Compatibilité des extensions"
+msgstr ""
+
+#: includes/class-dendrila-simple-edit-admin-access.php
+msgid "Les pages, formulaires, contenus et actions qui peuvent être attribués au plugin sont pris en charge. Certaines extensions contrôlent directement le rôle administrateur, partagent des réglages WordPress ou passent par un service externe : ces écrans peuvent nécessiter une adaptation du plugin."
+msgstr ""
